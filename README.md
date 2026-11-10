@@ -1,9 +1,12 @@
-# Verbative for Claude Code
+# Verbative Speak: text to speech for Claude Code
 
-Claude Code speaks. When a task finishes you hear a short summary of what Claude did.
-When it waits for you, you hear what it needs: an approval for a command or a file, an
-answer to its question, or a plan to review. Step away from the screen and still know
-where things stand.
+Text to speech for Claude Code. When a task finishes you hear a short summary of what
+Claude did. When it waits for you, you hear what it needs: an approval for a command or a
+file, an answer to its question, or a plan to review. Step away from the screen and still
+know where things stand.
+
+Claude Code's own `/voice` turns your speech into text. This plugin is the other
+direction: Claude speaking to you.
 
 - **Natural voice, on your machine.** Verbative's Kokoro voice runs locally: no API
   key, nothing sent to a speech service.

@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "verbative",
-  "description": "Verbative for Claude Code",
+  "description": "Verbative: text to speech for Claude Code",
   "owner": {
     "name": "Verbative",
     "email": "info@verbative.de"
@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "verbative-speak",
-      "description": "Claude Code speaks: a short summary when a task finishes, and what it needs when it waits for you: an approval, an answer, or a plan to review. Natural on-device voice, no API key.",
+      "description": "Text to speech for Claude Code: a short spoken summary when a task finishes, and what Claude needs when it waits for you: an approval, an answer, or a plan to review. Natural on-device voice, no API key.",
       "author": {
         "name": "Verbative"
       },

@@ -1,6 +1,6 @@
 {
   "name": "verbative-speak",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Text to speech for Claude Code: a short spoken summary when a task finishes, and what Claude needs when it waits for you: an approval, an answer, or a plan to review. Natural on-device voice, no API key. Free for 10 summaries a day.",
   "author": {
     "name": "Verbative",

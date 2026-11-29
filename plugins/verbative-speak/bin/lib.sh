@@ -4,7 +4,7 @@
 # lands in Verbative's data folder (the same one the VS Code extension uses), under
 # plugin/, so the plugin never touches the extension's own binaries.
 
-VB_PLUGIN_VERSION="0.3.1"
+VB_PLUGIN_VERSION="0.3.2"
 VB_UNSUPPORTED=""
 
 case "$(uname -s)" in

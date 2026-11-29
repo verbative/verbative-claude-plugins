@@ -6,10 +6,11 @@
 VB_RELEASES="https://github.com/verbative/verbative-dist/releases/download"
 
 # verbative-hooks: the hooks with the plugin mode (VERBATIVE_PLUGIN=1); v16 and later
-# answer the plugin's MCP server (__plugin-mcp).
-VB_HOOKS_TAG="verbative-hooks-v17"
-VB_HOOKS_SHA_darwin_arm64="9eb28fe9893c14947c67ecc624fd59bdb5f27a6a8cae712a857b891720485a1a"
-VB_HOOKS_SHA_win32_x64="981ad5397a54ed9dd799ff3b750c297c864ec67a469aa7299404ac51ffb5813f"
+# answer the plugin's MCP server (__plugin-mcp); v20 and later send no usage statistics,
+# and register the device with its random ID alone.
+VB_HOOKS_TAG="verbative-hooks-v20"
+VB_HOOKS_SHA_darwin_arm64="08738e90f7b22482dfce75d25de76e0a2cf948f4aa75301c0dfacbbfa7bf3b8d"
+VB_HOOKS_SHA_win32_x64="fe3f6f0ffd68142e492fa0715189c38f064e7ec1c781c5903f1085c7f5189ab8"
 
 # verbative-tts: the Kokoro voice engine (MLX on Apple Silicon, ONNX on Windows).
 # v7 and later take the voice speed with each request, so the plugin's own speed
